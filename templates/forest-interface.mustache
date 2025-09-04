@@ -1,0 +1,27 @@
+package {{packageName}};
+
+import com.dtflys.forest.annotation.*;
+{{#imports}}
+import {{this}};
+{{/imports}}
+
+@BaseRequest(baseURL = "{{server}}")
+@Headers({"Accept: application/xml"})
+public interface {{classname}} {
+
+{{#operations}}
+  {{#operation}}
+  @{{httpMethodPascal}}(url="{{path}}"{{#isMultipart}}, contentType="multipart/form-data"{{/isMultipart}})
+  {{returnType}} {{operationId}}(
+    {{#allParams}}
+    {{#isPathParam}}@PathVariable("{{paramName}}") {{dataType}} {{paramName}}{{/isPathParam}}
+    {{#isQueryParam}}@Query("{{paramName}}") {{dataType}} {{paramName}}{{/isQueryParam}}
+    {{#isHeaderParam}}@Header("{{paramNameOriginal}}") {{dataType}} {{paramName}}{{/isHeaderParam}}
+    {{#isBodyParam}}{{#isXml}}@XMLBody {{/isXml}}{{^isXml}}@JSONBody {{/isXml}}{{dataType}} {{paramName}}{{/isBodyParam}}
+    {{#isFormParam}}{{#isFile}}@DataFile("{{paramName}}") java.io.File {{paramName}}{{/isFile}}{{/isFormParam}}
+    {{^isLast}}, {{/isLast}}
+    {{/allParams}}
+  );
+  {{/operation}}
+{{/operations}}
+}
