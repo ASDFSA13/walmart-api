@@ -1,0 +1,205 @@
+{
+  "status": "200",
+  "payload": [
+    {
+      "itemId": null,
+      "gtin": "09095732070576",
+      "wpid": "4GPW71NN6UPT",
+      "lifecycleStatus": "ARCHIVED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Wall Cord Cover, DELAMU 142\" Hide A Cord One-Cord Channel Cord Hider Beige",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "price": {
+        "amount": "16.99",
+        "unit": null
+      },
+      "sku": "DLM00062-CC05-beige",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Beige"
+          }
+        ],
+        "primary": null
+      },
+      "variantGroupId": "20220212"
+    },
+    {
+      "itemId": null,
+      "gtin": "00746125029549",
+      "wpid": "0SHMF2XKIDOB",
+      "lifecycleStatus": "ARCHIVED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "314\" One-Cord Cable Concealer, PVC Mini Cord Cover, Paintable Raceway Kit for Hiding a Single Ethernet Cable, Speaker Wire, Floor Lamp Cord - 20X L15.7in W0.59in H0.4in, 2Pack",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "price": {
+        "amount": "22.99",
+        "unit": null
+      },
+      "sku": "WDLM-CM03-White-20 Pack",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": null,
+      "variantGroupId": null
+    },
+    {
+      "itemId": null,
+      "gtin": "09095732070569",
+      "wpid": "5SYQ020ONEO4",
+      "lifecycleStatus": "ARCHIVED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Wall Cord Cover, DELAMU 142\" Hide A Cord One-Cord Channel Cord Hider White",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Video\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "price": {
+        "amount": "15.99",
+        "unit": null
+      },
+      "sku": "DLM00005-CC05",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "White"
+          }
+        ],
+        "primary": null
+      },
+      "variantGroupId": "20220212"
+    },
+    {
+      "itemId": null,
+      "gtin": "09095732070057",
+      "wpid": "2R11JH2H669W",
+      "lifecycleStatus": "ARCHIVED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Wall Cord Hider, Yecaye Mini Size Cable Raceway for Hiding a Cable, Cord Cover for Single Wire Cover, 8X L15.7in W0.5in H0.35in, CMC06 White",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "price": {
+        "amount": "15.99",
+        "unit": null
+      },
+      "sku": "DLM-YCY00020-Ye-CMC06White",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": null,
+      "variantGroupId": null
+    },
+    {
+      "itemId": null,
+      "gtin": "09095732075700",
+      "wpid": "2TJQJY3E15H1",
+      "lifecycleStatus": "RETIRED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Cord Hider, LEOCASLET 40\" Cable management Cord Cable Concealer Hide A Wire for Wall, 3X L14in W0.59in H0.4in, White",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "price": {
+        "amount": "10.0",
+        "unit": null
+      },
+      "sku": "DLM-JDLEO003003-3PACK-151034",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": null,
+      "variantGroupId": null
+    },
+    {
+      "itemId": null,
+      "gtin": "09095732068214",
+      "wpid": "4IAR9G9LOSX2",
+      "lifecycleStatus": "ARCHIVED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Single Cord Cover, Delamu 157in Cable Hider Hide A Cord for Wall Gray",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"Cable Cord Covers\"]",
+      "price": {
+        "amount": "18.99",
+        "unit": null
+      },
+      "sku": "WM-DLM-CC03-Grey",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Grey"
+          }
+        ],
+        "primary": null
+      },
+      "variantGroupId": "CC031026"
+    },
+    {
+      "itemId": null,
+      "gtin": "09095732068221",
+      "wpid": "7BDARCT3QQG5",
+      "lifecycleStatus": "RETIRED",
+      "mart": "WALMART_US",
+      "publishedStatus": {
+        "status": "UNPUBLISHED",
+        "reasons": null
+      },
+      "productName": "Single Cord Cover, Delamu 157in PVC Cable Hider Hide A Cord on Wall, Black",
+      "manufacturer": null,
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"Cable Cord Covers\"]",
+      "price": {
+        "amount": "10.0",
+        "unit": null
+      },
+      "sku": "WM-DLM-CC03-Black",
+      "brand": null,
+      "productType": "Cable Covers",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Black"
+          }
+        ],
+        "primary": null
+      },
+      "variantGroupId": "CC031026"
+    }
+  ],
+  "limit": 20,
+  "totalItems": 7,
+  "nextCursor": null
+}

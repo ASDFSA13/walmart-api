@@ -1,0 +1,24 @@
+{
+  "ItemResponse": [
+    {
+      "mart": "WALMART_US",
+      "sku": "XCSJ12106DLM-241240-Gr",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3IX2PHFGV5XH",
+      "upc": "9095732077124",
+      "gtin": "09095732077124",
+      "productName": "Delamu 142in Cord Hider, Cable Cord Covers for 2-3 Wires on Wall, Gray",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    }
+  ],
+  "totalItems": 1
+}

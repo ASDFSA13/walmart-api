@@ -1,0 +1,1373 @@
+{
+  "ItemResponse": [
+    {
+      "mart": "WALMART_US",
+      "sku": "XCSJ12106DLM-241240-Gr",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3IX2PHFGV5XH",
+      "upc": "9095732077124",
+      "gtin": "09095732077124",
+      "productName": "Delamu 142in Cord Hider, Cable Cord Covers for 2-3 Wires on Wall, Gray",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-DLM851003",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "4TZWLX39OVZ6",
+      "upc": "9123107023916",
+      "gtin": "09123107023916",
+      "productName": "DELAMU 2 Pack Acrylic 2-Tier Under Sinks Organizer, Pull-out Sink Organizer for Bathroom Counter Top, Kitchen, Transparent",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Sink Accessories\"]",
+      "productType": "Cabinet Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 21.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "226uso",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "finish",
+            "value": "2Pcs 12.26\"D x 7.48\"W x 9\"H/11\"H"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "OV-ANT002002-Round-BK",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5PA9HIOTXAHZ",
+      "upc": "9095732076882",
+      "gtin": "09095732076882",
+      "productName": "Delamu Round Coffee Table Rustic Wood for Living Room, Black",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"Living Room Furniture\",\"Coffee Tables\",\"Wood Coffee Tables\"]",
+      "productType": "Coffee Tables",
+      "price": {
+        "currency": "USD",
+        "amount": 99.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CoT202508",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Black"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-5Tier-Gray-YCY798003",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "0ZJ3VQQXUYTP",
+      "upc": "9095732075557",
+      "gtin": "09095732075557",
+      "productName": "Over Door Hanging Organizer, Yecaye 1 Pack Hanging Storage Shelves 5 Pockets for Bathroom, Gray",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"Hanging Closet Organizers\"]",
+      "productType": "Hanging Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 22.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250818ODO",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "5-Shelf-Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "CA1-LM850003",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "2PU0Z916NEWG",
+      "upc": "9123107023954",
+      "gtin": "09123107023954",
+      "productName": "LAMU 2 Tier Lazy Susan Turntable Cabinet Organizer, Rotating Kitchen Spice Organizer, Storage Rack for Kitchen, Fridge and Bathroom, Makeup Holder Cosmetic Storage and Organizer Clear",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Counter Organizers\"]",
+      "productType": "Spice Racks & Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 16.98
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM868001-SOC1",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "4IDGWMH0U15I",
+      "upc": "9095732075991",
+      "gtin": "09095732075991",
+      "productName": "Shoe Storage for Closet, DELAMU Large Closet Bins with Clear Lid, Fits 16 Pairs",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"shoe storage\",\"Shoe Racks\"]",
+      "productType": "Shoe Racks",
+      "price": {
+        "currency": "USD",
+        "amount": 20.89
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-SDBY01402YCY-beige",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5WFPYIQ4EU5K",
+      "upc": "9379172182885",
+      "gtin": "09379172182885",
+      "productName": "Delamu Over the Door Organizer 61x14x5.5, 6 Large Front & 12 Side Pockets, Hanging Storage Closet Door Organizer for Bedroom, Bathroom Nursery Storage, Beige",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"Hanging Closet Organizers\"]",
+      "productType": "Hanging Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 23.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "6largeshoestorage",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Beige"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "VI-TDS006001-MakeupBag-P",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5NOVAXK76AG0",
+      "upc": "9095732076370",
+      "gtin": "09095732076370",
+      "productName": "TidyStash Makeup Bag Set, Cosmetic Organizer Bag for Women, Cute Zipper Makeup Pouch, 3 Pcs",
+      "shelf": "[\"Home Page\",\"Beauty\",\"Makeup\",\"Makeup Tools and Accessories\"]",
+      "productType": "Makeup Bags",
+      "price": {
+        "currency": "USD",
+        "amount": 14.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250220-MB",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Beige"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "YCY799003-Ubs-Beige-2pack",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "702KXJ0SV2LF",
+      "upc": "9095732076172",
+      "gtin": "09095732076172",
+      "productName": "Delamu 2-Pack Under Bed Storage Container Bins with Wheels, Beige",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Storage Baskets & Bins\",\"Under Bed Storage\"]",
+      "productType": "Storage Chests & Boxes",
+      "price": {
+        "currency": "USD",
+        "amount": 39.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20240919udbs",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Beige"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-DLM867002",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "6YXGO78EVQBP",
+      "upc": "9123107023923",
+      "gtin": "09123107023923",
+      "productName": "2-tier Vanity Perfume Organizer, Bathroom Organizers and Storage, Bathroom Countertop Organizer with 2 Drawers, Multi-Purpose Makeup Organizer Countertop Cosmetics, Bathroom Decor, Clear",
+      "shelf": "[\"Home Page\",\"Home\",\"Bath\",\"Bathroom Storage\"]",
+      "productType": "Makeup Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "vanity217",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "15.4\"H x 12\"L x 7.8\"D Clear"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "OV-ANT009001-TVS-Be",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1C8LK6DY3UYH",
+      "upc": "9095732076837",
+      "gtin": "09095732076837",
+      "productName": "TV Stand for 65 Inch TV, Delamu Fluted Modern Entertainment TV Console Table, Natural Oak",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"TV Stands & Entertainment Centers\",\"TV Stands\"]",
+      "productType": "Television Stands",
+      "price": {
+        "currency": "USD",
+        "amount": 169.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-DLM867001",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "7JQXLLURUPVQ",
+      "upc": "9123107023930",
+      "gtin": "09123107023930",
+      "productName": "Makeup Organizer for Vanity Storage- Acrylic Drawers for Cosmetics, Skin Care - Countertop Bathroom Counter Organizer, Ideal for Bathroom, Bedroom",
+      "shelf": "[\"Home Page\",\"Home\",\"Bath\",\"Bathroom Storage\"]",
+      "productType": "Makeup Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "vanity217",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "15.4\"H x 12\"L x 7.8\"D Amber"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-TDS007001-AM",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "16TF84ZDGGX5",
+      "upc": "9123107024104",
+      "gtin": "09123107024104",
+      "productName": "2-Tier Makeup Organizers Countertop, Versatile Bathroom Counter Organizer, Cosmetic Make Up Organizers for Vanity, Cute Skincare Organizer (Amber)",
+      "shelf": "[\"Home Page\",\"Home\",\"Bath\",\"Bathroom Accessories\",\"Bathroom Accessories\"]",
+      "productType": "Makeup Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 14.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "415makeup",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "10.3''H x 8.5''D x 9''L Amber"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-KK00001-Tape2",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3U7F32DM9P52",
+      "upc": "9095732071283",
+      "gtin": "09095732071283",
+      "productName": "Yecaye Double Sided Mounting Tape Heavy Duty, 2 Rolls, 32.8FT",
+      "shelf": "[\"Home Page\",\"Office Supplies\",\"Tape\",\"Double Sided Tape\"]",
+      "productType": "Mounting Tapes",
+      "price": {
+        "currency": "USD",
+        "amount": 10.0
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20240204-CT",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "32.8'-B"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "VI-TDS006002-MakeupBag-PF",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "377ZS3CTMJMB",
+      "upc": "9095732076387",
+      "gtin": "09095732076387",
+      "productName": "TidyStash 3 Piece Makeup Bag Set Mini, Small & Large Cosmetic Bags",
+      "shelf": "[\"Home Page\",\"Beauty\",\"Makeup\",\"Makeup Tools and Accessories\"]",
+      "productType": "Makeup Bags",
+      "price": {
+        "currency": "USD",
+        "amount": 12.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250220-MB",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Pink"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "OV-ANT006001-TVST",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "6O8QHRG781XF",
+      "upc": "9095732076585",
+      "gtin": "09095732076585",
+      "productName": "DELAMU TV Stand for 75 inch TV, Entertainment Center Table Cabinets with Sliding Barn Doors, Rustic Brown",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"TV Stands & Entertainment Centers\",\"TV Stands\"]",
+      "productType": "Television Stands",
+      "price": {
+        "currency": "USD",
+        "amount": 169.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-CC01-10Black-DLM845004",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3CCUSXLWL10W",
+      "upc": "9095732068320",
+      "gtin": "09095732068320",
+      "productName": "DELAMU 157\" Cord Hider Hide TV Wires, 157 in Cable Cover Kit, 10 Count Black",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CC20240322",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "M-Black"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "WM-DLM-CC05-White-DLM00079",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "4UFPUC2O8GAX",
+      "upc": "9095732068399",
+      "gtin": "09095732068399",
+      "productName": "Delamu CC05 Cord Cover Wall, Delamu 142in One-Cord Cable Cover, White",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 10.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CC05-1029",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "White"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "TDS001002-JewelBox-BK",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "4Q88OX17PUZD",
+      "upc": "9095732077094",
+      "gtin": "09095732077094",
+      "productName": "TidyStash Jewelry Boxes for Women, Large Jewelry Organizers and Storage, Black",
+      "shelf": "[\"Home Page\",\"Clothing\",\"Jewelry & Accessories\"]",
+      "productType": "Jewelry Boxes",
+      "price": {
+        "currency": "USD",
+        "amount": 45.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "TDS001-0820",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Black"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-SushiRoller-DLM00080",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "2CEELHRQ3NP2",
+      "upc": "9095732074826",
+      "gtin": "09095732074826",
+      "productName": "Delamu Sushi Making Kit, 20-Piece Bamboo Sushi Mat Roller Set",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Tools & Gadgets\",\"Kitchen Tools & Gadgets\",\"Kitchen Utensil Sets\"]",
+      "productType": "Sushi Rolling Mats & Rolling Kits",
+      "price": {
+        "currency": "USD",
+        "amount": 19.79
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "2025SUSHIT",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "20Pcs"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-SLTS01004DLM-5tBK",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5JWUX0DWQ23O",
+      "upc": "9123107024050",
+      "gtin": "09123107024050",
+      "productName": "5-Tier Over the Door Pantry Organizer, Delamu Spice Rack Organizer with Door Hook for Kitchen Pantry,Wall Mount Spice Rack, Black",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Counter Organizers\"]",
+      "productType": "Spice Racks & Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 25.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "808sprack",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "5 Tier 16.3\"W x 50\"H x 4.65\"D Black"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "VI-DLM918001-5T-RB",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "40XL8IL4Z5XW",
+      "upc": "9095732076462",
+      "gtin": "09095732076462",
+      "productName": "Fruit Vegetable Basket for Kitchen, Delamu 5-Tier Rolling Utility Carts Produce Stand with Wheels",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"Kitchen & Dining Furniture\",\"Kitchen Islands & Carts\"]",
+      "productType": "Kitchen Storage Carts",
+      "price": {
+        "currency": "USD",
+        "amount": 43.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "KSC202503-N",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "5-Tier"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-DLM835001",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "67CJQM59UW5C",
+      "upc": "9123107023909",
+      "gtin": "09123107023909",
+      "productName": "2 Sets of 2-Tier Delamu Multi-Purpose Bathroom Organizers, Stackable Kitchen Pantry Organization, Pull Out Medicine Cabinet Organizer with Movable Dividers",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Sink Accessories\"]",
+      "productType": "Cabinet Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 22.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "226uso",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "finish",
+            "value": "2Pcs 12.6\"D x 8.27\"W x 9\"H/10.6\"H"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "XY-LM001004",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5VHLLLHH3AYV",
+      "upc": "9379172194840",
+      "gtin": "09379172194840",
+      "productName": "Turntable Organizer for Refrigerator, Delamu Extra Large Rectangle Lazy Susans,  Acrylic Lazy Susan Turntable",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Counter Organizers\"]",
+      "productType": "Lazy Susans",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-YCY907004-GR2X",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3FFG2FG2E8Z9",
+      "upc": "9123107024173",
+      "gtin": "09123107024173",
+      "productName": "Delamu 2 Pack Over The Door Organizer Storage, 8 shelf Door Organizer Hanging, Hanging Closet Organizers and Storage Organizer, Closet Door Organizers for Storage, Nursery, Bedroom, Grey",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"shoe storage\",\"Shoe Racks\"]",
+      "productType": "Shoe Racks",
+      "price": {
+        "currency": "USD",
+        "amount": 35.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "707shoestorage",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Gray"
+          },
+          {
+            "name": "count_per_pack",
+            "value": "2"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM932001-241240-9Pack",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3B0TT19EGO5U",
+      "upc": "9095732076721",
+      "gtin": "09095732076721",
+      "productName": "Delamu TV Cord Hider, 142in Cable Cord Covers for Wires on Wall",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 15.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "TDS001001-JewelBox-WH",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "6EGLA6C03WQO",
+      "upc": "9095732077087",
+      "gtin": "09095732077087",
+      "productName": "TidyStash Jewelry Boxes for Women, Large Jewelry Organizers and Storage Rotating, Cream White",
+      "shelf": "[\"Home Page\",\"Clothing\",\"Jewelry & Accessories\"]",
+      "productType": "Jewelry Boxes",
+      "price": {
+        "currency": "USD",
+        "amount": 39.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "TDS001-0820",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Cream White"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "OV-ANT002001-round",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "13MNP8W3079Z",
+      "upc": "9123107024135",
+      "gtin": "09123107024135",
+      "productName": "DELAMU Round Wood Coffee Tables for Living Room, Rustic Brown",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"Living Room Furniture\",\"Coffee Tables\",\"Wood Coffee Tables\"]",
+      "productType": "Coffee Tables",
+      "price": {
+        "currency": "USD",
+        "amount": 109.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CoT202508",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Brown"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-SDBY01401YCY-grey",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "7K5E9HAT9VZB",
+      "upc": "9379172182878",
+      "gtin": "09379172182878",
+      "productName": "Delamu 1 PC Over the Door Organizer 61x14x5.5, 6 Large Front & 12 Side Pockets, Hanging Storage Closet Door Organizer for Bedroom, Bathroom and Baby Nursery Storage",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"Hanging Closet Organizers\"]",
+      "productType": "Hanging Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 23.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "6largeshoestorage",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "LH-LM892001-160L-Be",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1J0L81BQEQLL",
+      "upc": "9095732076769",
+      "gtin": "09095732076769",
+      "productName": "Delamu 160L 3-Bin Laundry Hamper with Wheels, Beige",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Laundry Storage & Organization\",\"Laundry Hampers\"]",
+      "productType": "Laundry Baskets, Sorters & Hampers",
+      "price": {
+        "currency": "USD",
+        "amount": 32.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "DLM-LB20250801",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "160L-Beige"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "1WM-DLM-CM02-White-6 Pack",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5XM0EQ8WT1XI",
+      "upc": "9095732068344",
+      "gtin": "09095732068344",
+      "productName": "Cord Cover, DELAMU 94.5\" Cord Hider for Wall Mounted TV, Hide TV Wires on Wall, White",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 11.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "3017MM-20250731",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "cable_length",
+            "value": "94.5"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "LM884001-JBCT-SL",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "40XAFKWDNV6B",
+      "upc": "9095732076561",
+      "gtin": "09095732076561",
+      "productName": "DELAMU Mini Travel Jewelry Box Case with Mirror,  Jewelry Bag Organzier for Women, Sliver",
+      "shelf": "[\"UNNAV\"]",
+      "productType": "Jewelry Boxes",
+      "price": {
+        "currency": "USD",
+        "amount": 11.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "0714XY",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Silver"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-CM01-White-10 Pack-DLM845001",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1S6LGU7NNIHR",
+      "upc": "747100203923",
+      "gtin": "00747100203923",
+      "productName": "Delamu Cord Cover Raceway Kit, 157\" Cable Management Channel, Paintable Cord Concealer System Covers Cable, Cord Wires, Hiding Wall Mount TV Powers Cords In Home Office, 10X L15.7 In X W0.95 In X 0.55 In",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"Cable Cord Covers\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 13.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "14X24MMCC",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "number_of_rails",
+            "value": "10"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "XY-YCY795001",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "2FZNUEYT2DW1",
+      "upc": "9379172194857",
+      "gtin": "09379172194857",
+      "productName": "6 X 15.7in PVC Cord Organizer, Delamu Cable Management Wall, Under Desk Cable Trays, and Self-Adhesive Raceways for Desk, Cable Hider, Black",
+      "shelf": "[\"Home Page\",\"Home Improvement\",\"Electrical\",\"Extension Cord Reels\",\"Extension Cord Holders\"]",
+      "productType": "Cable Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 16.49
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-5Tier-Beige-YCY798004",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5ZORLE6OG27D",
+      "upc": "9095732075564",
+      "gtin": "09095732075564",
+      "productName": "5-Tier Over Door Hanging Organizer, Yecaye 1 Pack 15 Pockets Wall Closet Hanging Storage Shelves for Bathroom, Beige",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"Hanging Closet Organizers\"]",
+      "productType": "Hanging Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 24.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250818ODO",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "5-Shelf-Beige"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-DLM885002-8ad",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1WRMXBNAUOJS",
+      "upc": "9123107024159",
+      "gtin": "09123107024159",
+      "productName": "Delamu over the Door Pantry Organizer, Adjustable 8-Tier Pantry Hanging Organizers and Storage, Hanging Spice Rack Shelves, Metal Laundry Room Organization",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Counter Organizers\"]",
+      "productType": "Spice Racks & Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 39.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "808sprack",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "8 Tier D5 x W15.5 x H64 inch Adjustable"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "OV-ANT003001-rect",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5BAEEUR3R185",
+      "upc": "9123107024142",
+      "gtin": "09123107024142",
+      "productName": "DELAMU Rustic Wood Rectangle Coffee Table for Living Room, Brown",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"Living Room Furniture\",\"Coffee Tables\",\"Wood Coffee Tables\"]",
+      "productType": "Coffee Tables",
+      "price": {
+        "currency": "USD",
+        "amount": 109.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CoffeeT202508",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Brown"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-YCY794001-CMC02-3PACK-White",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5L5NHC9NST5W",
+      "upc": "9095732068511",
+      "gtin": "09095732068511",
+      "productName": "Cord Hider, Yecaye 47In Large Cable Wires Cord Cover for Wall Mount TV PVC, White",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"Cable Cord Covers\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 10.0
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "YCY794ML",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "number_of_pieces",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-YCY00087-Ye-Doorganizer-Grey",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "6MGERQ3V8LDY",
+      "upc": "9095732069877",
+      "gtin": "09095732069877",
+      "productName": "Yecaye 6-Shelf Over the Door Organizer, Door Hanging Storage, Gray",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Closet Organizers\",\"Hanging Closet Organizers\"]",
+      "productType": "Hanging Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 22.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250818ODO",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "6-Tier Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "FLR-ODR869001-270S",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "2OZGESPS7S0F",
+      "upc": "9095732076066",
+      "gtin": "09095732076066",
+      "productName": "Ordora Sticky Lint Roller for Floor, 270 Sheets Toal",
+      "shelf": "[\"Home Page\",\"Household Essentials\",\"Laundry\",\"Laundry Additives\",\"Lint Roller\"]",
+      "productType": "Lint Removers",
+      "price": {
+        "currency": "USD",
+        "amount": 16.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20241017",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "270 Sheets"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "VI-ZX855001-SWB-2Pack",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "19IFQ3CPSU80",
+      "upc": "9095732076486",
+      "gtin": "09095732076486",
+      "productName": "DELAMU 2 Set Stackable Wire Basket with Wood Top, Kitchen Counter Pantry Organization and Storage",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Drawer & Cabinet Organizers\"]",
+      "productType": "Cabinet Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 24.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250728",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "A"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "KP-PAL004001",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "47D4XF4HAIB6",
+      "upc": "9123107024029",
+      "gtin": "09123107024029",
+      "productName": "Delamu Spice Drawer Organizer, 2 Tier - 2 Pack Expandable Spice Organization for Cabinet, Spice Rack Organizer for Cabinet, Seasoning Organizer and Spice Organizer for Drawer, Clear",
+      "shelf": "[\"Home Page\",\"Home\",\"Kitchen & Dining\",\"Kitchen Storage & Organization\",\"Counter Organizers\"]",
+      "productType": "Spice Racks & Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 12.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "712spicerack",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "number_of_pieces",
+            "value": "2"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM-CC01-10Grey-DLM845003",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1HTASBRWC8VB",
+      "upc": "9095732068313",
+      "gtin": "09095732068313",
+      "productName": "Cord Hider, 157in Delamu Cord Cover, Wire Covers for TV Cords Cable Management, Grey",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 19.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "CC20240322",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "size",
+            "value": "M-Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "YCY799001-UBedStorage-2pack",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "5BRGELOZ498K",
+      "upc": "9095732075977",
+      "gtin": "09095732075977",
+      "productName": "Delamu 2 Pack Under Bed Storage Containers with Wheels, Gray",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Storage Baskets & Bins\",\"Shop All Storage Baskets & Bins\"]",
+      "productType": "Storage Chests & Boxes",
+      "price": {
+        "currency": "USD",
+        "amount": 39.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20240919udbs",
+      "variantGroupInfo": {
+        "isPrimary": true,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "2xANT010001-CGCM00103ANT-Be",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "1Z19L4QMIJGA",
+      "upc": "9095732076868",
+      "gtin": "09095732076868",
+      "productName": "Delamu Nightstand Set of 2 with Charging Station, End Table with 2 Drawers, Natural Oak",
+      "shelf": "[\"Home Page\",\"Home\",\"Furniture\",\"Bedroom Furniture\",\"Nightstands\",\"Modern Nightstands\"]",
+      "productType": "Nightstands",
+      "price": {
+        "currency": "USD",
+        "amount": 199.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "20250616BsTable",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "Natural Oak"
+          },
+          {
+            "name": "number_of_pieces",
+            "value": "2"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "LH-YCY891001-100L-GR",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3CL9R31WMGLT",
+      "upc": "9095732076608",
+      "gtin": "09095732076608",
+      "productName": "DELAMU Laundry Hamper with Wheels and Lid 26 Gal (100L), Gray",
+      "shelf": "[\"Home Page\",\"Baby\",\"Nursery & Decor\",\"Nursery Storage and Organizers\",\"All Nursery Storage\"]",
+      "productType": "Laundry Baskets, Sorters & Hampers",
+      "price": {
+        "currency": "USD",
+        "amount": 24.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "DLM-LB20250801",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "100L-Gray"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "LH-YCY897001-150L-GRNW",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "6UZWKRU8WE69",
+      "upc": "9095732076677",
+      "gtin": "09095732076677",
+      "productName": "DELAMU 150L Laundry Hamper with Lid, Gray",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Laundry Storage & Organization\",\"Laundry Hampers\"]",
+      "productType": "Laundry Baskets, Sorters & Hampers",
+      "price": {
+        "currency": "USD",
+        "amount": 29.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "DLMLH20250801",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "150L Gray-Without Wheels"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "DLM00053-CC02-15White2024",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "71MKSO7BT66O",
+      "upc": "9095732075960",
+      "gtin": "09095732075960",
+      "productName": "Delamu 254-Inch Cable Cover, White PVC Cable Management Kit, 15-Count",
+      "shelf": "[\"Home Page\",\"Electronics\",\"TV & Home Theater\",\"TV Accessories\",\"TV Cables & Connectors\"]",
+      "productType": "Cable Covers",
+      "price": {
+        "currency": "USD",
+        "amount": 22.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "3017MM-20250731",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "cable_length",
+            "value": "254"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "LH-YCY891002-100L-BK",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "3I40KS3GLNJQ",
+      "upc": "9095732076813",
+      "gtin": "09095732076813",
+      "productName": "Delamu 100L Laundry Hamper with Wheels and Lid, Black",
+      "shelf": "[\"Home Page\",\"Home\",\"Storage & Organization\",\"Laundry Storage & Organization\",\"Laundry Hampers\"]",
+      "productType": "Laundry Baskets, Sorters & Hampers",
+      "price": {
+        "currency": "USD",
+        "amount": 24.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false,
+      "variantGroupId": "DLM-LB20250801",
+      "variantGroupInfo": {
+        "isPrimary": false,
+        "groupingAttributes": [
+          {
+            "name": "actual_color",
+            "value": "100L-Black"
+          }
+        ]
+      }
+    },
+    {
+      "mart": "WALMART_US",
+      "sku": "XY-YCY885001-wood",
+      "condition": "New",
+      "availability": "In_stock",
+      "wpid": "0Y1DYZ8S4WK5",
+      "upc": "9123107024203",
+      "gtin": "09123107024203",
+      "productName": "Delamu 1 Pack Cable Management Box Handmade Rattan Cable Organizer 2 Open Slots Cords Hider Box Under Desk Cord Organizer for Computer Router USB Hub & Power Strip",
+      "shelf": "[\"Home Page\",\"Home Improvement\",\"Electrical\",\"Extension Cord Reels\",\"Extension Cord Holders\"]",
+      "productType": "Cable Organizers",
+      "price": {
+        "currency": "USD",
+        "amount": 16.99
+      },
+      "publishedStatus": "PUBLISHED",
+      "lifecycleStatus": "ACTIVE",
+      "isDuplicate": false
+    }
+  ],
+  "totalItems": 108
+}
